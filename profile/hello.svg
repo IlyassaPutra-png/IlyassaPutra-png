@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="58" viewBox="0 0 440 58" role="img" aria-label="Halo, aku Ilyassa!">
+  <style>
+    .ch { animation: type 6.5s infinite backwards; }
+    .cur { animation: slide 6.5s steps(18) infinite, curblink 0.9s steps(1) infinite; }
+    @keyframes type { 0%, 100% { opacity: 0; } 1.5%, 78% { opacity: 1; } 82% { opacity: 0; } }
+    @keyframes slide {
+      0% { transform: translateX(-351.0px); }
+      26%, 80% { transform: translateX(0px); }
+      98%, 100% { transform: translateX(-351.0px); }
+    }
+    @keyframes curblink { 0%, 55% { opacity: 1; } 56%, 100% { opacity: 0.2; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <g font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="30" font-weight="700" fill="#F2EDE4">
+    <text x="2" y="38" fill="#E85D2A">&gt;</text>
+    <text class="ch" x="34.0" y="38" style="animation-delay:0.000s">H</text><text class="ch" x="53.5" y="38" style="animation-delay:0.085s">a</text><text class="ch" x="73.0" y="38" style="animation-delay:0.170s">l</text><text class="ch" x="92.5" y="38" style="animation-delay:0.255s">o</text><text class="ch" x="112.0" y="38" style="animation-delay:0.340s">,</text><text class="ch" x="131.5" y="38" style="animation-delay:0.425s"> </text><text class="ch" x="151.0" y="38" style="animation-delay:0.510s">a</text><text class="ch" x="170.5" y="38" style="animation-delay:0.595s">k</text><text class="ch" x="190.0" y="38" style="animation-delay:0.680s">u</text><text class="ch" x="209.5" y="38" style="animation-delay:0.765s"> </text><text class="ch" x="229.0" y="38" style="animation-delay:0.850s">I</text><text class="ch" x="248.5" y="38" style="animation-delay:0.935s">l</text><text class="ch" x="268.0" y="38" style="animation-delay:1.020s">y</text><text class="ch" x="287.5" y="38" style="animation-delay:1.105s">a</text><text class="ch" x="307.0" y="38" style="animation-delay:1.190s">s</text><text class="ch" x="326.5" y="38" style="animation-delay:1.275s">s</text><text class="ch" x="346.0" y="38" style="animation-delay:1.360s">a</text><text class="ch" x="365.5" y="38" style="animation-delay:1.445s">!</text>
+    <rect class="cur" x="389.0" y="13" width="10" height="28" rx="1" fill="#E85D2A"/>
+  </g>
+</svg>

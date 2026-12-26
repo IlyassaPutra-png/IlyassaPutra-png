@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="72" viewBox="0 0 360 72" role="img" aria-label="GITHUB">
+  <rect x="0.5" y="0.5" width="359" height="71" rx="8" fill="#242320" stroke="#4A4841"/>
+  <rect x="0.5" y="65" width="359" height="6.5" rx="3" fill="#181816"/>
+  <rect x="18" y="20" width="8" height="8" rx="4" fill="#E85D2A"/>
+  <text x="36" y="28" fill="#F2EDE4" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700" letter-spacing="1.4">GITHUB</text>
+  <text x="36" y="49" fill="#9E9A90" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="11">github.com/IlyassaPutra-png</text>
+  <text x="340" y="34" text-anchor="end" fill="#69665E" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="10">CH-01</text>
+  <text x="340" y="51" text-anchor="end" fill="#E85D2A" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700">↗</text>
+</svg>

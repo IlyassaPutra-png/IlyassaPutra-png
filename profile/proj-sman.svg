@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="168" viewBox="0 0 560 168" role="img" aria-label="SMAN-01-PARAKANSALAK — Blade · PHP · CSS · JavaScript · TypeScript">
+  <style>
+    .dot { animation: blink 2.6s steps(1) infinite; }
+    @keyframes blink { 0%, 72% { opacity: 1; } 73%, 100% { opacity: 0.3; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <rect x="0.5" y="0.5" width="559" height="167" rx="10" fill="#1E1E1C" stroke="#33322E"/>
+  <rect x="0.5" y="0.5" width="6" height="167" rx="3" fill="#6B9E78"/>
+  <circle cx="542" cy="18" r="3.5" fill="#181816" stroke="#33322E" stroke-width="1"/><line x1="539.9" y1="15.9" x2="544.1" y2="20.1" stroke="#4A4841" stroke-width="1"/><circle cx="542" cy="150" r="3.5" fill="#181816" stroke="#33322E" stroke-width="1"/><line x1="539.9" y1="147.9" x2="544.1" y2="152.1" stroke="#4A4841" stroke-width="1"/>
+
+  <text x="26" y="30" fill="#69665E" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="10" letter-spacing="1.6">MOD-02 // PUBLIC</text>
+  <circle cx="516" cy="26" r="3.5" fill="#6B9E78" class="dot"/>
+
+  <text x="26" y="64" fill="#F2EDE4" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="-0.3">SMAN-01-PARAKANSALAK</text>
+  <text x="26" y="92" fill="#9E9A90" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="13.5">Web project organized with dedicated backend</text>
+  <text x="26" y="111" fill="#9E9A90" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="13.5">(BE) and frontend (FE) directories.</text>
+
+  <line x1="26" y1="128" x2="526" y2="128" stroke="#33322E" stroke-width="1"/>
+  <text x="26" y="149" fill="#69665E" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="11" letter-spacing="0.4">Blade · PHP · CSS · JavaScript · TypeScript</text>
+  <text x="526" y="149" text-anchor="end" fill="#6B9E78" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700">OPEN ↗</text>
+</svg>

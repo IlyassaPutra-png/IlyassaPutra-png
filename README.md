@@ -1,142 +1,88 @@
 <!--
   GitHub Profile README — Ilyassa Putra (IlyassaPutra-png)
-  Visual style: flat matte dark aesthetic (#0E1116 / #151A22 / #262D38 / #4E86C6)
-  No gradients, no neon glow, no external tracking scripts.
-  Static fallback banner: assets/banner-static.png
+  Theme: Analog Studio / Matte Industrial Hardware (Dieter Rams × Teenage Engineering)
+  Palette: #141413 · #1E1E1C · #33322E · #F2EDE4 · #E85D2A · #6B9E78 · #D4A94E
+  Pure CSS-animated SVGs · Zero gradients · Zero neon glow · Zero external trackers
 -->
 
-<div align="center">
-
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner-static.png">
-  <img src="assets/banner.gif" alt="Ilyassa Putra — Software Developer animated banner" width="100%" />
-</picture>
-
-</div>
+<p align="center">
+  <img src="./profile/hero-console.svg" width="100%" alt="Ilyassa Putra — Software Developer Analog Studio Console" />
+</p>
 
 <br />
 
-## Introduction
+<img align="right" src="./profile/mascot-desk.svg" width="225" alt="Animated studio desk with turntable and steaming coffee mug" />
 
-**Software Developer · Building Practical Web & Software Solutions**
+<img src="./profile/hello.svg" width="400" alt="Halo, aku Ilyassa!" />
 
-> "Hi, I'm Ilyassa Putra, a developer passionate about creating meaningful digital experiences through technology, creativity, and continuous learning."
+<p>
+  Software Developer yang fokus membangun aplikasi web dan perangkat lunak yang fungsional, rapi, dan enak digunakan. Suka memecah masalah nyata menjadi kode yang terstruktur, antarmuka yang bersih, dan terus belajar lewat proyek nyata maupun kolaborasi.
+</p>
 
----
+<p>
+  <sub><code>STATUS: OPEN TO LEARNING</code> &nbsp;·&nbsp; <code>WEB</code> &nbsp;·&nbsp; <code>BACKEND</code> &nbsp;·&nbsp; <code>UI/UX</code> &nbsp;·&nbsp; <code>SYSTEMS</code></sub>
+</p>
 
-## About Me
-
-- Focused on building clean, maintainable, and practical digital solutions across web and software development.
-- Enjoys breaking down real-world problems into structured, understandable code.
-- Drawn to modern development tooling and clear user-centered design.
-- Committed to continuous learning through hands-on projects and collaborative coursework.
-
----
-
-## Professional Interests
-
-| Area | Focus |
-| :--- | :--- |
-| **Software Engineering** | Designing structured, readable, and reliable applications |
-| **Web Development** | Building responsive, modern interfaces and web platforms |
-| **Backend Development** | Server-side logic, APIs, and application architecture |
-| **Database Systems** | Data modeling and structured persistence |
-| **UI/UX & Digital Experiences** | Clean visual hierarchy, usability, and restrained motion |
-| **Artificial Intelligence** | Exploring practical applications of AI in software workflows |
+<br clear="both" />
 
 ---
 
-## Tech Stack
+## ■ Patch Bay — Teknologi & Alat
 
-Based on code in public repositories owned by [`IlyassaPutra-png`](https://github.com/IlyassaPutra-png?tab=repositories). Placeholders mark areas not yet verified in public repos.
+<p align="center">
+  <img src="./profile/tech.svg" width="100%" alt="Tech stack verified from public repositories: TypeScript, JavaScript, PHP, Blade, Python, C++, React, Vite, Tailwind CSS, HTML5, CSS3, Git, GitHub, Vercel" />
+</p>
 
-<table>
-  <tr>
-    <th align="left">Category</th>
-    <th align="left">Technologies</th>
-  </tr>
-  <tr>
-    <td><strong>Languages</strong></td>
-    <td>TypeScript, JavaScript, PHP, Python, HTML, CSS, Blade <em>(plus C++ in collaborative forks)</em></td>
-  </tr>
-  <tr>
-    <td><strong>Frontend</strong></td>
-    <td>React, Vite, Tailwind CSS, React Router, GSAP</td>
-  </tr>
-  <tr>
-    <td><strong>Backend</strong></td>
-    <td>PHP &amp; Blade templates <em>(add frameworks such as Laravel / Node.js when verified)</em></td>
-  </tr>
-  <tr>
-    <td><strong>Database</strong></td>
-    <td><code>[Add database systems, e.g., MySQL / PostgreSQL]</code></td>
-  </tr>
-  <tr>
-    <td><strong>Tools</strong></td>
-    <td>Git, GitHub, Vercel <em>(deployments)</em>, <code>[Add preferred editor / CLI tools]</code></td>
-  </tr>
-</table>
+<sub>*Berdasarkan kode di repositori publik milik <code>IlyassaPutra-png</code>. C++ berasal dari repo kolaboratif / fork.</sub>
 
 ---
 
-## Featured Projects
+## ■ Project Modules
 
-Selected public repositories owned by `IlyassaPutra-png`.
+<p align="center">
+  <a href="https://github.com/IlyassaPutra-png/Portofolio"><img src="./profile/proj-portofolio.svg" width="48%" alt="Portofolio — TypeScript, React, Vite, Tailwind, GSAP" /></a>&nbsp;&nbsp;<a href="https://github.com/IlyassaPutra-png/SMAN-01-PARAKANSALAK"><img src="./profile/proj-sman.svg" width="48%" alt="SMAN-01-PARAKANSALAK — Blade, PHP, CSS, JavaScript, TypeScript" /></a>
+</p>
 
-| Project | Description | Stack | Links |
-| :--- | :--- | :--- | :--- |
-| **[Portofolio](https://github.com/IlyassaPutra-png/Portofolio)** | Personal developer portfolio web application. | TypeScript, React, Vite, Tailwind CSS, GSAP | [Repo](https://github.com/IlyassaPutra-png/Portofolio) · [Live](https://ilyassa-portfolio-ochre.vercel.app) |
-| **[SMAN-01-PARAKANSALAK](https://github.com/IlyassaPutra-png/SMAN-01-PARAKANSALAK)** | Web project structured with separate backend (`BE`) and frontend (`FE`) directories. | Blade, PHP, CSS, JavaScript, TypeScript | [Repo](https://github.com/IlyassaPutra-png/SMAN-01-PARAKANSALAK) |
-| **[wedding](https://github.com/IlyassaPutra-png/wedding)** | Interactive web application built with modern React UI primitives. | TypeScript, React, Vite, Tailwind CSS | [Repo](https://github.com/IlyassaPutra-png/wedding) |
-| **[Portofolio-Client](https://github.com/IlyassaPutra-png/Portofolio-Client)** | Client portfolio website built with TypeScript and CSS. | TypeScript, CSS, JavaScript | [Repo](https://github.com/IlyassaPutra-png/Portofolio-Client) · [Live](https://hendrik-portfolio-two.vercel.app) |
-| **[PemWeb](https://github.com/IlyassaPutra-png/PemWeb)** | Web programming coursework and frontend exercises. | CSS, HTML, JavaScript | [Repo](https://github.com/IlyassaPutra-png/PemWeb) |
+<p align="center">
+  <a href="https://github.com/IlyassaPutra-png/wedding"><img src="./profile/proj-wedding.svg" width="48%" alt="wedding — TypeScript, React, Vite, Tailwind CSS" /></a>&nbsp;&nbsp;<a href="https://github.com/IlyassaPutra-png/Portofolio-Client"><img src="./profile/proj-client.svg" width="48%" alt="Portofolio-Client — TypeScript, CSS, JavaScript" /></a>
+</p>
 
-<br />
-
-<div align="center">
-  <img src="assets/developer-animation.gif" alt="Compact terminal animation showing developer focus" width="560" />
-</div>
+<p align="center">
+  <a href="https://github.com/IlyassaPutra-png/PemWeb"><img src="./profile/proj-pemweb.svg" width="48%" alt="PemWeb — CSS, HTML, JavaScript" /></a>
+</p>
 
 ---
 
-## GitHub Statistics
+## ■ Contribution Tape & Statistik
 
-Stats cards below are generated directly from the **GitHub REST API** using [`.github/workflows/update-stats.yml`](.github/workflows/update-stats.yml) and [`scripts/update_stats.py`](scripts/update_stats.py). No external badge servers, no tracking pixels, and no custom secrets required.
+<p align="center">
+  <img src="./profile/activity-wave.svg" width="100%" alt="Animated 53-week GitHub contribution waveform — 211 contributions in the last year" />
+</p>
 
-<div align="center">
+<p align="center">
+  <img src="./profile/stats.svg" width="100%" alt="GitHub statistics summary for IlyassaPutra-png" />
+</p>
 
-<img src="profile/stats.svg" alt="GitHub overview statistics for IlyassaPutra-png" width="49%" />
-<img src="profile/top-languages.svg" alt="Top programming languages by bytes for IlyassaPutra-png" width="49%" />
-
-</div>
-
-<details>
-<summary>About these statistics</summary>
-
-- Counts reflect **public repositories** owned by `IlyassaPutra-png` (non-forked).
-- Language percentages are computed from **bytes of code** reported by the GitHub Languages API.
-- The workflow runs on a weekly schedule and can be triggered manually via **Actions → Update Profile Stats**.
-
-</details>
+<p align="center">
+  <sub><a href="https://github.com/IlyassaPutra-png?tab=repositories">Lihat semua repositori publik ↗</a> &nbsp;·&nbsp; <a href="./assets/banner-static.png">Static banner fallback</a></sub>
+</p>
 
 ---
 
-## Currently Learning
+## ■ Sedang Dieksplorasi
 
-- Deepening full-stack web architecture and backend API design.
-- Exploring database modeling and query optimization.
-- `[Add specific framework, language, or concept you are currently studying]`
+- Arsitektur web full-stack dan perancangan API backend.
+- Pemodelan basis data dan sistem yang mudah dirawat.
+- Eksplorasi praktis penerapan AI dalam alur kerja perangkat lunak.
 
 ---
 
-## Connect With Me
+## ■ Connect With Me
 
-- **GitHub**: [github.com/IlyassaPutra-png](https://github.com/IlyassaPutra-png)
-- **Portfolio**: [ilyassa-portfolio-ochre.vercel.app](https://ilyassa-portfolio-ochre.vercel.app)
-- `[Add LinkedIn, Email, or other verified links when ready]`
+<p align="center">
+  <a href="https://github.com/IlyassaPutra-png"><img src="./profile/connect-github.svg" width="38%" alt="GitHub — IlyassaPutra-png" /></a>&nbsp;&nbsp;&nbsp;<a href="https://ilyassa-portfolio-ochre.vercel.app"><img src="./profile/connect-portfolio.svg" width="38%" alt="Portfolio — ilyassa-portfolio-ochre.vercel.app" /></a>
+</p>
 
-<br />
-
-<div align="center">
-  <sub>Static banner fallback: <a href="assets/banner-static.png">assets/banner-static.png</a></sub>
-</div>
+<p align="center">
+  <sub>Tambahkan LinkedIn atau Email di sini kapan pun kamu siap.</sub>
+</p>
